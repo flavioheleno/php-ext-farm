@@ -800,9 +800,9 @@
     "total": 125
   },
   "vld": {
-    "path": "history/2026/11/22/vld-VLD.0.11.0-45006961520.json",
+    "path": "history/2026/11/29/vld-VLD.0.11.0-46249303536.json",
     "version": "VLD.0.11.0",
-    "updated_at": "2026-11-22T10:05:30Z",
+    "updated_at": "2026-11-29T10:36:16Z",
     "pass": 0,
     "fail": 125,
     "total": 125
