@@ -88,9 +88,9 @@
     "total": 125
   },
   "pg_query": {
-    "path": "history/2026/11/23/pg_query-0.48.0-45244863236.json",
+    "path": "history/2026/11/29/pg_query-0.48.0-46249234299.json",
     "version": "0.48.0",
-    "updated_at": "2026-11-23T19:25:05Z",
+    "updated_at": "2026-11-29T10:24:01Z",
     "pass": 0,
     "fail": 125,
     "total": 125
