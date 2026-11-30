@@ -784,9 +784,9 @@
     "total": 145
   },
   "swoole": {
-    "path": "history/2026/11/16/swoole-6.2.5-43810938310.json",
-    "version": "6.2.5",
-    "updated_at": "2026-11-16T05:42:12Z",
+    "path": "history/2026/11/30/swoole-6.3.0-46370938571.json",
+    "version": "6.3.0",
+    "updated_at": "2026-11-30T07:16:14Z",
     "pass": 48,
     "fail": 77,
     "total": 125
