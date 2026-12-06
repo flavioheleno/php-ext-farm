@@ -744,9 +744,9 @@
     "total": 125
   },
   "relay": {
-    "path": "history/2026/11/29/relay-0.61.1-46249256108.json",
+    "path": "history/2026/12/06/relay-0.61.1-47635337418.json",
     "version": "0.61.1",
-    "updated_at": "2026-11-29T10:26:57Z",
+    "updated_at": "2026-12-06T10:42:47Z",
     "pass": 0,
     "fail": 125,
     "total": 125
