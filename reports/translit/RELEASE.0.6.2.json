@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T10:36:14Z",
+  "last_updated": "2026-12-06T10:45:16Z",
   "builds": {
     "2026": {
       "02": {
@@ -18,6 +18,9 @@
         "15": "history/2026/11/15/translit-RELEASE.0.6.2-43696209062.json",
         "22": "history/2026/11/22/translit-RELEASE.0.6.2-45006947184.json",
         "29": "history/2026/11/29/translit-RELEASE.0.6.2-46249290213.json"
+      },
+      "12": {
+        "06": "history/2026/12/06/translit-RELEASE.0.6.2-47635372724.json"
       }
     }
   }
