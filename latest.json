@@ -704,12 +704,12 @@
     "total": 145
   },
   "mailparse": {
-    "path": "history/2026/09/13/mailparse-3.2.0-34744425271.json",
-    "version": "3.2.0",
-    "updated_at": "2026-09-13T09:52:34Z",
-    "pass": 18,
-    "fail": 1,
-    "total": 19
+    "path": "history/2026/12/07/mailparse-3.2.2-47768759322.json",
+    "version": "3.2.2",
+    "updated_at": "2026-12-07T09:27:50Z",
+    "pass": 121,
+    "fail": 4,
+    "total": 125
   },
   "maxminddb": {
     "path": "history/2026/11/23/maxminddb-1.15.0-45125032383.json",
