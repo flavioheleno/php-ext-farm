@@ -616,12 +616,12 @@
     "total": 145
   },
   "jsonpath": {
-    "path": "history/2026/11/23/jsonpath-4.0.0-45125028388.json",
-    "version": "4.0.0",
-    "updated_at": "2026-11-23T08:31:44Z",
-    "pass": 121,
+    "path": "history/2026/12/07/jsonpath-5.0.0-47768750865.json",
+    "version": "5.0.0",
+    "updated_at": "2026-12-07T09:25:55Z",
+    "pass": 120,
     "fail": 4,
-    "total": 125
+    "total": 124
   },
   "zstd": {
     "path": "history/2026/11/30/zstd-0.19.1-46511584026.json",
