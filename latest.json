@@ -656,9 +656,9 @@
     "total": 145
   },
   "lz4": {
-    "path": "history/2026/10/19/lz4-0.8.0-39196791927.json",
-    "version": "0.8.0",
-    "updated_at": "2026-10-19T04:03:19Z",
+    "path": "history/2026/12/07/lz4-0.8.2-47768754716.json",
+    "version": "0.8.2",
+    "updated_at": "2026-12-07T09:29:05Z",
     "pass": 121,
     "fail": 4,
     "total": 125
