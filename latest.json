@@ -840,11 +840,11 @@
     "total": 125
   },
   "grpc": {
-    "path": "history/2026/11/23/grpc-1.85.4-45125024548.json",
-    "version": "1.85.4",
-    "updated_at": "2026-11-23T08:44:35Z",
-    "pass": 116,
-    "fail": 9,
-    "total": 125
+    "path": "history/2026/12/07/grpc-1.86.0-47768746553.json",
+    "version": "1.86.0",
+    "updated_at": "2026-12-07T10:21:41Z",
+    "pass": 107,
+    "fail": 7,
+    "total": 114
   }
 }
