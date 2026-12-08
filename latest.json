@@ -592,11 +592,11 @@
     "total": 72
   },
   "excimer": {
-    "path": "history/2026/08/03/excimer-1.2.7-30781543347.json",
-    "version": "1.2.7",
-    "updated_at": "2026-08-03T04:26:19Z",
-    "pass": 116,
-    "fail": 9,
+    "path": "history/2026/12/08/excimer-1.2.8-48010774367.json",
+    "version": "1.2.8",
+    "updated_at": "2026-12-08T07:37:03Z",
+    "pass": 106,
+    "fail": 19,
     "total": 125
   },
   "fastcsv": {
