@@ -760,11 +760,11 @@
     "total": 145
   },
   "solr": {
-    "path": "history/2026/10/04/solr-2.9.3-37186755239.json",
-    "version": "2.9.3",
-    "updated_at": "2026-10-04T11:48:39Z",
-    "pass": 83,
-    "fail": 42,
+    "path": "history/2026/12/14/solr-2.10.1-49293627976.json",
+    "version": "2.10.1",
+    "updated_at": "2026-12-14T13:23:25Z",
+    "pass": 101,
+    "fail": 24,
     "total": 125
   },
   "snappy": {
