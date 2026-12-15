@@ -1,11 +1,11 @@
 {
   "amqp": {
-    "path": "history/2026/02/14/amqp-2.2.0-21997936895.json",
-    "version": "2.2.0",
-    "updated_at": "2026-02-14T01:10:32Z",
-    "pass": 145,
-    "fail": 0,
-    "total": 145
+    "path": "history/2026/12/15/amqp-2.3.0-49527088336.json",
+    "version": "2.3.0",
+    "updated_at": "2026-12-15T11:20:07Z",
+    "pass": 91,
+    "fail": 34,
+    "total": 125
   },
   "pcov": {
     "path": "history/2026/10/04/pcov-1.0.12-37186724257.json",
