@@ -208,9 +208,9 @@
     "total": 145
   },
   "mongodb": {
-    "path": "history/2026/12/07/mongodb-2.5.10-47923924175.json",
-    "version": "2.5.10",
-    "updated_at": "2026-12-07T21:57:51Z",
+    "path": "history/2026/12/21/mongodb-2.6.0-50803428113.json",
+    "version": "2.6.0",
+    "updated_at": "2026-12-21T13:13:38Z",
     "pass": 101,
     "fail": 24,
     "total": 125
