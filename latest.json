@@ -552,12 +552,12 @@
     "total": 125
   },
   "yar": {
-    "path": "history/2026/08/17/yar-2.4.0-32003935587.json",
-    "version": "2.4.0",
-    "updated_at": "2026-08-17T07:10:14Z",
-    "pass": 87,
-    "fail": 38,
-    "total": 125
+    "path": "history/2026/12/21/yar-2.4.1-50903877438.json",
+    "version": "2.4.1",
+    "updated_at": "2026-12-21T22:20:39Z",
+    "pass": 115,
+    "fail": 9,
+    "total": 124
   },
   "dbus": {
     "path": "history/2026/02/14/dbus-0.4.1-21997960326.json",
