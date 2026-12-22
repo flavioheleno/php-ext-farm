@@ -16,12 +16,12 @@
     "total": 125
   },
   "apcu": {
-    "path": "history/2026/02/14/apcu-5.1.28-21997938462.json",
-    "version": "5.1.28",
-    "updated_at": "2026-02-14T06:51:52Z",
-    "pass": 145,
-    "fail": 0,
-    "total": 145
+    "path": "history/2026/12/22/apcu-5.2.0-50960174184.json",
+    "version": "5.2.0",
+    "updated_at": "2026-12-22T03:13:35Z",
+    "pass": 121,
+    "fail": 4,
+    "total": 125
   },
   "inotify": {
     "path": "history/2026/02/14/inotify-3.0.1-21997990862.json",
