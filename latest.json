@@ -512,12 +512,12 @@
     "total": 125
   },
   "zip": {
-    "path": "history/2026/12/20/zip-PHP.ZIP-1.12.1-50597114224.json",
+    "path": "history/2026/12/27/zip-PHP.ZIP-1.12.1-52079405004.json",
     "version": "PHP.ZIP-1.12.1",
-    "updated_at": "2026-12-20T08:27:32Z",
+    "updated_at": "2026-12-27T11:54:23Z",
     "pass": 0,
-    "fail": 125,
-    "total": 125
+    "fail": 124,
+    "total": 124
   },
   "zmq": {
     "path": "history/2026/12/27/zmq-1.1.2-52079407197.json",
