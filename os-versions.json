@@ -4,7 +4,8 @@
       "3.21",
       "3.22",
       "3.23",
-      "3.24"
+      "3.24",
+      "3.25"
     ],
     "exclude": []
   },
@@ -15,9 +16,18 @@
       "trixie"
     ],
     "exclude": [
-      {"version": "trixie", "arch": "arm32v6"},
-      {"version": "bullseye", "arch": "arm32v6"},
-      {"version": "bookworm", "arch": "arm32v6"}
+      {
+        "version": "trixie",
+        "arch": "arm32v6"
+      },
+      {
+        "version": "bullseye",
+        "arch": "arm32v6"
+      },
+      {
+        "version": "bookworm",
+        "arch": "arm32v6"
+      }
     ]
   }
 }
