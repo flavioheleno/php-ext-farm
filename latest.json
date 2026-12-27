@@ -520,9 +520,9 @@
     "total": 125
   },
   "zmq": {
-    "path": "history/2026/12/20/zmq-1.1.2-50597116071.json",
+    "path": "history/2026/12/27/zmq-1.1.2-52079407197.json",
     "version": "1.1.2",
-    "updated_at": "2026-12-20T08:26:45Z",
+    "updated_at": "2026-12-27T11:16:51Z",
     "pass": 0,
     "fail": 125,
     "total": 125
