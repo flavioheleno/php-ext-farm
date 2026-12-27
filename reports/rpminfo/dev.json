@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T08:25:16Z",
+  "last_updated": "2026-12-27T11:14:38Z",
   "builds": {
     "2026": {
       "02": {
@@ -21,7 +21,8 @@
       "12": {
         "06": "history/2026/12/06/rpminfo-dev-47635340039.json",
         "13": "history/2026/12/13/rpminfo-dev-49127935097.json",
-        "20": "history/2026/12/20/rpminfo-dev-50597040577.json"
+        "20": "history/2026/12/20/rpminfo-dev-50597040577.json",
+        "27": "history/2026/12/27/rpminfo-dev-52079323931.json"
       }
     }
   }
