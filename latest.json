@@ -272,11 +272,11 @@
     "total": 125
   },
   "blake3": {
-    "path": "history/2026/09/21/blake3-2026.9.13.1-35559649500.json",
-    "version": "2026.9.13.1",
-    "updated_at": "2026-09-21T04:10:19Z",
-    "pass": 121,
-    "fail": 4,
+    "path": "history/2026/12/29/blake3-2026.12.23.1-52417521276.json",
+    "version": "2026.12.23.1",
+    "updated_at": "2026-12-29T00:37:33Z",
+    "pass": 87,
+    "fail": 38,
     "total": 125
   },
   "corefill": {
